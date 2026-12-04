@@ -27,7 +27,7 @@ Main responsibility for the modular Angular front-end architecture in a team of 
 Architect of several Angular front-ends on shared core libraries in a team of 3 to 4, migration from Angular 14 to 20+, responsible for WCAG 2.1 certification, REST APIs with .NET Core/C#, OpenShift, SAFe.
 
 **Wealthior Group** (since 2026)<br>
-Founder. Web apps with Node.js and Next.js, LLM integration (Claude, OpenAI, Gemini), more than 50 production n8n workflows, Claude Code plugins, plus own products like Pernotto and Claude Daily, a daily AI briefing built on GPT-OSS, Gemini 2.5 Flash and Claude Sonnet. Recent client work: the new Rovator website (live since 12/2026) and the Gisin Group relaunch.
+Founder. Web apps with Node.js and Next.js, LLM integration (Claude, OpenAI, Gemini), more than 50 production n8n workflows, Claude Code plugins, plus own products like Pernotto and Claude Daily, a daily AI briefing built on Claude Haiku, Gemini 2.5 Flash and Claude Sonnet. Recent client work: the new Rovator website (live since 12/2026) and the Gisin Group relaunch.
 
 ## Stack
 
