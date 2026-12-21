@@ -17,13 +17,13 @@
 
 ### Experience
 
-<p><picture><source media="(max-width: 768px)" srcset="assets/experience-m.svg"><img src="assets/experience.svg" width="100%" alt="Experience: Base-Net Informatik AG 2011 to 2023, apprenticeship then full-stack web engineer, front-end architecture of WinCredit 3. xappido ag for the Canton of Zurich 2023 to 2026, ZHservices. Wealthior Group GmbH since 2026, founder. Education: BSc Business Information Technology, Dipl. Techniker HF, CAS Frontend Engineering."></picture></p>
+<p><picture><source media="(max-width: 768px)" srcset="assets/experience-m.svg"><img src="assets/experience.svg" width="100%" alt="Experience: Base-Net Informatik AG (now FINNOFLEET Schweiz AG) 2011 to 2023, apprenticeship then full-stack web engineer, front-end architecture of WinCredit 3. xappido ag for the Canton of Zurich 2023 to 2026, ZHservices. Wealthior Group GmbH since 2026, founder. Education: BSc Business Information Technology, Dipl. Techniker HF, CAS Frontend Engineering."></picture></p>
 
 Education: BSc Business Information Technology (2025) · Dipl. Techniker HF Application Development (2022) · CAS Frontend Engineering (2018)<br>
 Certified: [Claude with the Anthropic API](https://verify.skilljar.com/c/tciyh3nurqjq) · [Claude with Vertex AI](https://verify.skilljar.com/c/nm8eun5rogp4) (Anthropic, 2026) · [Angular Architecture with Nx](https://mastercourses.dev/live/mod/customcert/verify_certificate.php?code=GCIfX5vtlZ) (2023)
 
 <p><a href="https://www.mazzotta.dev/en#contact"><picture><source media="(max-width: 768px)" srcset="assets/footer-m.svg"><img src="assets/footer.svg" width="100%" alt="Available now for remote projects. 100% remote, company based in Switzerland, with overlap with Swiss business hours. Contracts via Wealthior Group GmbH, Cham ZG."></picture></a></p>
 
-<p><a href="https://www.mazzotta.dev/en#contact"><img src="assets/btn-call.svg" height="46" alt="Book a free 30-min intro call"></a>&nbsp;<a href="https://labs.wealthior-group.ch"><img src="assets/btn-labs.svg" height="46" alt="Wealthior Labs"></a>&nbsp;<a href="https://www.linkedin.com/in/roberto-mazzotta"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;<a href="https://x.com/mazzotta_dev"><img src="assets/btn-x.svg" height="46" alt="X"></a>&nbsp;<a href="mailto:info@mazzotta.dev"><img src="assets/btn-mail.svg" height="46" alt="info@mazzotta.dev"></a></p>
+<p><a href="https://www.mazzotta.dev/en#contact"><img src="assets/btn-call.svg" height="46" alt="Book a free 30-min intro call"></a>&nbsp;<a href="https://www.wealthiorlabs.ch"><img src="assets/btn-labs.svg" height="46" alt="Wealthior Labs"></a>&nbsp;<a href="https://www.linkedin.com/in/roberto-mazzotta"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;<a href="https://x.com/mazzotta_dev"><img src="assets/btn-x.svg" height="46" alt="X"></a>&nbsp;<a href="mailto:info@mazzotta.dev"><img src="assets/btn-mail.svg" height="46" alt="info@mazzotta.dev"></a></p>
 
 <sub>Most of my work is client code and therefore private. Public repositories are on the way and will be pinned here.</sub>
