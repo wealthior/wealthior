@@ -3,6 +3,12 @@
 
 <p><a href="https://www.mazzotta.dev/en#contact"><img src="assets/btn-call.svg" height="46" alt="Book a free 30-min intro call"></a>&nbsp;<a href="https://www.mazzotta.dev"><img src="assets/btn-web.svg" height="46" alt="mazzotta.dev"></a>&nbsp;<a href="https://www.linkedin.com/in/roberto-mazzotta"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;<a href="https://x.com/mazzotta_dev"><img src="assets/btn-x.svg" height="46" alt="X"></a>&nbsp;<a href="mailto:info@mazzotta.dev"><img src="assets/btn-mail.svg" height="46" alt="info@mazzotta.dev"></a></p>
 
+### Open source
+
+<p><a href="https://github.com/wealthior/wealthior-radar"><picture><source media="(max-width: 768px)" srcset="assets/work-radar-m.svg"><img src="assets/work-radar.svg" width="100%" alt="Wealthior Radar, open source, live since 12/2026. Shows which young GitHub projects are picking up stars, read from the public counters four times a day. React and TypeScript, a Python collector, no backend, no analytics."></picture></a></p>
+
+[Open the radar](https://wealthior.github.io/wealthior-radar/) · [Code](https://github.com/wealthior/wealthior-radar) · [How the numbers are made](https://github.com/wealthior/wealthior-radar/blob/main/docs/methodology.md)
+
 ### AI architecture in practice
 
 <p><picture><source media="(max-width: 768px)" srcset="assets/arch-m.svg"><img src="assets/arch.svg" width="100%" alt="Architecture of my own multi-agent system: inputs from Telegram, mail and schedules go to n8n, a control agent assigns work to 14 specialised Claude agents, a human approves everything that leaves the system. Underneath: models routed by cost (Claude, Gemini, OpenAI Codex, Qwen via Ollama), a knowledge base in an Obsidian vault with RAG, and a token budget guard. Results: expensive model runs cut from 61 to 19 per week by routing models by cost, base load per Claude Code session cut from 59k to 21k tokens, a local model sorted 18 of 21 mails like Claude Sonnet."></picture></p>
@@ -26,4 +32,4 @@ Certified: [Claude with the Anthropic API](https://verify.skilljar.com/c/tciyh3n
 
 <p><a href="https://www.mazzotta.dev/en#contact"><img src="assets/btn-call.svg" height="46" alt="Book a free 30-min intro call"></a>&nbsp;<a href="https://www.wealthiorlabs.ch"><img src="assets/btn-labs.svg" height="46" alt="Wealthior Labs"></a>&nbsp;<a href="https://www.linkedin.com/in/roberto-mazzotta"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"></a>&nbsp;<a href="https://x.com/mazzotta_dev"><img src="assets/btn-x.svg" height="46" alt="X"></a>&nbsp;<a href="mailto:info@mazzotta.dev"><img src="assets/btn-mail.svg" height="46" alt="info@mazzotta.dev"></a></p>
 
-<sub>Most of my work is client code and therefore private. Public repositories are on the way and will be pinned here.</sub>
+<sub>Most of my work is client code and therefore private. The public repositories are pinned below.</sub>
